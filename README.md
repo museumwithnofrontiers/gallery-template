@@ -130,8 +130,7 @@ Collections, no dynasty with a translated history) is left `null`, and the
 suite skips the test that needs it. Tests of this gallery's own go after the
 call.
 
-`src/dataset.config.js`'s `projectColors` needs the same kind of pass (see its
-`TODO(dataset):` comment). The Explore-partner notice comes from the package (`notice` on each item);
+The Explore-partner notice comes from the package (`notice` on each item);
 `src/dataset.config.js` needs no project list for it. A new gallery has no
 legacy addresses, so it sets no `legacyPaths`.
 
